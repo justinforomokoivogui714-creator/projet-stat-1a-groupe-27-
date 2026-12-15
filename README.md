@@ -1,11 +1,11 @@
-# projet-stat-1a-groupe-27-
+# Projet-Stat-1a-GROUPE-27-JUSTIN FATIMA MODOU
 Projet statistique de première année
 
 # Gagner au Loto 🍀 et remplir ma piscine de pièces d'or 🪙 
 
 ## Présentation
 Analyser les résultats du Loto pour tenter de découvrir les combinaisons gagnantes !
- # JUSTIN 
+ # JUSTIN FOROMO KOIVOGUI
 ## Fonctionnalités
 - **Charger** : récupérer les données depuis S3
 - **Nettoyer** : apurer et préparer les données
