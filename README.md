@@ -5,7 +5,7 @@ Projet statistique de première année
 
 ## Présentation
 Analyser les résultats du Loto pour tenter de découvrir les combinaisons gagnantes !
-
+ # JUSTIN 
 ## Fonctionnalités
 - **Charger** : récupérer les données depuis S3
 - **Nettoyer** : apurer et préparer les données
